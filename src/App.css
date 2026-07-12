@@ -1,0 +1,192 @@
+.app {
+  max-width: 960px;
+  color: #f1f1f1;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  color: #b8bcc4;
+  font-size: 0.95rem;
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.palette {
+  background: #262a33;
+  border-radius: 12px;
+  padding: 16px;
+  width: 200px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.palette-section {
+  margin-bottom: 18px;
+}
+
+.palette-section h2 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9aa0ab;
+  margin: 0 0 10px;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.1s ease;
+}
+
+.swatch:hover {
+  transform: scale(1.12);
+}
+
+.swatch--active {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px #262a33, 0 0 0 4px #fff;
+}
+
+.shapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.shape-btn {
+  background: #333844;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  transition: transform 0.1s ease, border-color 0.1s ease;
+}
+
+.shape-btn:hover {
+  transform: scale(1.05);
+}
+
+.shape-btn--active {
+  border-color: #fff;
+}
+
+.shape-preview {
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.action-btn {
+  background: #3fa146;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.1s ease;
+}
+
+.action-btn:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.action-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.action-btn--danger {
+  background: #d3241e;
+}
+
+.count {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #9aa0ab;
+}
+
+.baseplate {
+  position: relative;
+  border-radius: 8px;
+  background-color: #2e8b3d;
+  background-image: radial-gradient(circle at center, rgba(0, 0, 0, 0.18) 32%, transparent 33%);
+  background-size: 30px 30px;
+  box-shadow:
+    inset 0 0 0 2px rgba(0, 0, 0, 0.25),
+    0 8px 20px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.brick {
+  position: absolute;
+  border-radius: 3px;
+  display: grid;
+  place-items: center;
+  box-shadow:
+    inset 0 -4px 0 rgba(0, 0, 0, 0.25),
+    inset 0 3px 0 rgba(255, 255, 255, 0.3),
+    0 3px 5px rgba(0, 0, 0, 0.35);
+  animation: pop 0.12s ease-out;
+}
+
+.brick--ghost {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.brick--invalid {
+  opacity: 0.35;
+  filter: grayscale(0.6);
+}
+
+.stud {
+  width: 62%;
+  height: 62%;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 -2px 0 rgba(0, 0, 0, 0.2),
+    inset 0 2px 0 rgba(255, 255, 255, 0.35);
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.7);
+  }
+  to {
+    transform: scale(1);
+  }
+}
