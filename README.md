@@ -1,6 +1,6 @@
 # lego-game
 
-Brick Builder — a free-build Lego brick sandbox. Pick a color and shape, then click the baseplate to build. Click a placed brick to remove it.
+Brick Builder — a free-build 3D Lego brick sandbox. Drag to rotate the camera, scroll to zoom. Pick a color and shape, then click to build — even on top of other bricks. Switch to Erase mode to remove the topmost bricks.
 
 ## Running locally
 

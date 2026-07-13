@@ -11,8 +11,11 @@
     "deploy": "vite build && wrangler deploy"
   },
   "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
     "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "react-dom": "^19.2.7",
+    "three": "^0.185.1"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.44.0",
@@ -26,6 +29,7 @@
   "allowScripts": {
     "sharp@0.34.5": true,
     "workerd@1.20260708.1": true,
-    "esbuild@0.28.1": true
+    "esbuild@0.28.1": true,
+    "fsevents@2.3.3": true
   }
 }
